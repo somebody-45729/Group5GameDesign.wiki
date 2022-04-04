@@ -1,4 +1,4 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.nintendo.com%2Fstore%2Fproducts%2Fjust-shapes-and-beats-switch%2F&psig=AOvVaw2J6PBSFDCgiFvwZDe_NrBh&ust=1649187395710000&source=images&cd=vfe&ved=0CAcQjRxqFwoTCNiImPyT-_YCFQAAAAAdAAAAABAD)
+
 ## Game Overview
 * **Title:** Shape Dodgers
 * **Platform:** Web Browsers
