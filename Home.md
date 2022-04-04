@@ -1,4 +1,4 @@
-
+![](https://media.discordapp.net/attachments/956270592754090015/960624566928015440/CloseToMe.png)
 ## Game Overview
 * **Title:** Shape Dodgers
 * **Platform:** Web Browsers
