@@ -22,10 +22,10 @@
 Each level has its own unique boss with unique attack pattern, continue to dodge each wave of attacks against the given time set. 3 Lives or else its game over and have to restart at the beginning. Completing each level would give a certain amount of points (including the number of lives still available throughout the entire run)
 
 ### Sub-Objectives
-Survive as long as possible (til the end) else beat your previous record regarding score.
+Survive as long as possible (until the end) else beat your previous record regarding score.
 
 ## Premise
-No Story. Dodge. Die. Repeat.
+No Story. Mainly just dodging/avoiding all incoming enemy projectiles for all given levels. Survive or Restart again.
 
 ### Game Setting
 There are 3 total levels (based on 3 separate shapes: circle, square, and triangle) with each one having their own bullet pattern and even (if possible in time given) movement that is to be avoided. With each level also having their own time limit (getting longer and longer as each level is progressed). 
