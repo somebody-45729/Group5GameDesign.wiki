@@ -1,4 +1,4 @@
-| Sprite | Designer or link | | Added to game by | 
+| Sprite | Designer or link | Added to game by | 
 | ------------- | ------------- | ------------- |
 | Menu BG  | Kyunghoon Han | Kyunghoon Han |
 | Level BG | Haley Kelly  | Haley Kelly  |
