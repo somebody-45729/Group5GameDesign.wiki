@@ -2,6 +2,7 @@
 | ------------- | ------------- |
 | Menu BG  | Kyunghoon Han |
 | Level BG | Haley Kelly  |
+| Health Bar  | Haley Kelly |
 | Square Boss Sprite  | Haley Kelly |
 | Circle Boss Sprite  | Haley Kelly |
 | Triangle Boss Sprite  | Haley Kelly |
