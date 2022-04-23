@@ -1,7 +1,7 @@
 * Generally, camelcase methods and variable names.
 * Methods should start with a capital.
 
-# For individual Boss patterns:
+# Individual Boss Patterns
 * Use Coroutines (IEnumerator blocks) to call BulletSpawner methods.
 * Use InvokeRepeating on regular methods to send out bullets in fixed intervals.
 * 50 seems like a good pool size.
